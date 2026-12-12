@@ -47,7 +47,6 @@
       "cdnBase": "https://cdn.jsdelivr.net/gh/FightingGameEngine/DemoAssets@main/charsMARVEL/Agent%20venom/",
       "files": [
         "Agent venom.def",
-        "Agent venom.sff",
         "Agent venom.air",
         "Agent venom.snd",
         "Agent venom.cmd",
@@ -63,7 +62,30 @@
         "blanco.act"
       ],
       "portrait": "portraits/charsMARVEL/Agent venom.png",
-      "source": "charsMARVEL"
+      "source": "charsMARVEL",
+      "parts": {
+        "Agent venom.sff": {
+          "size": 37686743,
+          "md5": "6eb5f74894056c9e7768eb57ff53ccfe",
+          "blocks": [
+            {
+              "path": "Agent venom.sff.part000",
+              "bytes": 16777216,
+              "md5": "0aa5546143274a97032364969cac8c63"
+            },
+            {
+              "path": "Agent venom.sff.part001",
+              "bytes": 16777216,
+              "md5": "3d15e749d7366a387a3a98aae0e4980f"
+            },
+            {
+              "path": "Agent venom.sff.part002",
+              "bytes": 4132311,
+              "md5": "40b4383b65b09a2d4097f7eea4778876"
+            }
+          ]
+        }
+      }
     },
     {
       "id": "Apocalypse",
@@ -362,7 +384,6 @@
       "cdnBase": "https://cdn.jsdelivr.net/gh/FightingGameEngine/DemoAssets@main/charsMARVEL/Cyclops/",
       "files": [
         "Cyclops.def",
-        "Cyclops.sff",
         "Cyclops.air",
         "Cyclops.snd",
         "Cyclops.cmd",
@@ -373,7 +394,25 @@
         "zv1.act"
       ],
       "portrait": "portraits/charsMARVEL/Cyclops.png",
-      "source": "charsMARVEL"
+      "source": "charsMARVEL",
+      "parts": {
+        "Cyclops.sff": {
+          "size": 26232940,
+          "md5": "9d7e88552b29259b97687f1de93f27b7",
+          "blocks": [
+            {
+              "path": "Cyclops.sff.part000",
+              "bytes": 16777216,
+              "md5": "b4d7848aef349a2c8c9cd69d966e4ad8"
+            },
+            {
+              "path": "Cyclops.sff.part001",
+              "bytes": 9455724,
+              "md5": "4c52550a05f4d0d60c6d85559166b563"
+            }
+          ]
+        }
+      }
     },
     {
       "id": "Daredevil",
@@ -450,7 +489,6 @@
       "cdnBase": "https://cdn.jsdelivr.net/gh/FightingGameEngine/DemoAssets@main/charsMARVEL/DoctorStrange/",
       "files": [
         "DoctorStrange.def",
-        "DoctorStrange.sff",
         "DoctorStrange.air",
         "DoctorStrange.snd",
         "DoctorStrange.cmd",
@@ -460,7 +498,30 @@
         "AvX4.act"
       ],
       "portrait": "portraits/charsMARVEL/DoctorStrange.png",
-      "source": "charsMARVEL"
+      "source": "charsMARVEL",
+      "parts": {
+        "DoctorStrange.sff": {
+          "size": 43934034,
+          "md5": "8b2ad4a965f445ffaa7b16210034ab7c",
+          "blocks": [
+            {
+              "path": "DoctorStrange.sff.part000",
+              "bytes": 16777216,
+              "md5": "d085abc3c7745c86b1e5c428fb5ee80c"
+            },
+            {
+              "path": "DoctorStrange.sff.part001",
+              "bytes": 16777216,
+              "md5": "8cc54a12bab8e3056a6acb6f2e940bb0"
+            },
+            {
+              "path": "DoctorStrange.sff.part002",
+              "bytes": 10379602,
+              "md5": "6be5a165ddb01ae7b105de542907c5da"
+            }
+          ]
+        }
+      }
     },
     {
       "id": "Drax",
@@ -624,7 +685,6 @@
         "Groot.def",
         "Groot7.sff",
         "Groot14.air",
-        "Groot4.snd",
         "Groot_Medium6.cmd",
         "Groot10.cns",
         "Groot_-2.cns",
@@ -644,7 +704,25 @@
         "10.act"
       ],
       "portrait": "portraits/charsMARVEL/Groot.png",
-      "source": "charsMARVEL"
+      "source": "charsMARVEL",
+      "parts": {
+        "Groot4.snd": {
+          "size": 31733206,
+          "md5": "7abd38e8eea4c1113a4c01061be944c3",
+          "blocks": [
+            {
+              "path": "Groot4.snd.part000",
+              "bytes": 16777216,
+              "md5": "556befdb1f500326f8c15155bf7b77da"
+            },
+            {
+              "path": "Groot4.snd.part001",
+              "bytes": 14955990,
+              "md5": "f6101edf7075d4b618e0f1b7fa05d1e1"
+            }
+          ]
+        }
+      }
     },
     {
       "id": "Havok",
@@ -848,7 +926,35 @@
         "Helper.cns"
       ],
       "portrait": "portraits/charsMARVEL/Ironfist.png",
-      "source": "charsMARVEL"
+      "source": "charsMARVEL",
+      "parts": {
+        "Ironfistend.sff": {
+          "size": 59110892,
+          "md5": "9b0b1095ce0dabd69ae9747b1dd99220",
+          "blocks": [
+            {
+              "path": "Ironfistend.sff.part000",
+              "bytes": 16777216,
+              "md5": "10abb1749dfc3e2ed2f62554fa6c6e49"
+            },
+            {
+              "path": "Ironfistend.sff.part001",
+              "bytes": 16777216,
+              "md5": "b8a09c3b4faf60c1863c8a1c42036592"
+            },
+            {
+              "path": "Ironfistend.sff.part002",
+              "bytes": 16777216,
+              "md5": "d7bce8b71792d336f9f0c8dbaf2d6f87"
+            },
+            {
+              "path": "Ironfistend.sff.part003",
+              "bytes": 8779244,
+              "md5": "92c46f50094236b86912597b3ee71bba"
+            }
+          ]
+        }
+      }
     },
     {
       "id": "Ironman",
@@ -1086,7 +1192,6 @@
         "drone.cns",
         "M.O.D.O.K.sff",
         "M.O.D.O.K.air",
-        "M.O.D.O.K.snd",
         "1.act",
         "2.act",
         "3.act",
@@ -1101,7 +1206,25 @@
         "12.act"
       ],
       "portrait": "portraits/charsMARVEL/M.O.D.O.K.png",
-      "source": "charsMARVEL"
+      "source": "charsMARVEL",
+      "parts": {
+        "M.O.D.O.K.snd": {
+          "size": 21152204,
+          "md5": "a5cf778f4a75478b066b991bbbcbc77e",
+          "blocks": [
+            {
+              "path": "M.O.D.O.K.snd.part000",
+              "bytes": 16777216,
+              "md5": "620b7c5422e4d7b7aa0f9507715264e2"
+            },
+            {
+              "path": "M.O.D.O.K.snd.part001",
+              "bytes": 4374988,
+              "md5": "3220e61c80d1a5e00ceced9eb36448a7"
+            }
+          ]
+        }
+      }
     },
     {
       "id": "Magneto",
@@ -1294,7 +1417,6 @@
         "Namor.def",
         "n.sff",
         "MarvelTemplate.air",
-        "MarvelTemplate.snd",
         "MarvelTemplate.cmd",
         "MarvelTemplate.cns",
         "DCvsMarvelcommon1.cns",
@@ -1306,7 +1428,25 @@
         "px4.act"
       ],
       "portrait": "portraits/charsMARVEL/Namor.png",
-      "source": "charsMARVEL"
+      "source": "charsMARVEL",
+      "parts": {
+        "MarvelTemplate.snd": {
+          "size": 22202619,
+          "md5": "c616325de241211d1c0975b629fd2dc8",
+          "blocks": [
+            {
+              "path": "MarvelTemplate.snd.part000",
+              "bytes": 16777216,
+              "md5": "09a364e950d026ba89c62bd04fb85540"
+            },
+            {
+              "path": "MarvelTemplate.snd.part001",
+              "bytes": 5425403,
+              "md5": "d0b32aceca9898f4142807b4ddd95600"
+            }
+          ]
+        }
+      }
     },
     {
       "id": "nate",
@@ -1421,9 +1561,7 @@
       "cdnBase": "https://cdn.jsdelivr.net/gh/FightingGameEngine/DemoAssets@main/charsMARVEL/Onslaught/",
       "files": [
         "onslaught.def",
-        "onslaught.sff",
         "onslaught.air",
-        "onslaught.snd",
         "onslaught.cmd",
         "onslaught.cns",
         "common.st",
@@ -1448,7 +1586,51 @@
         "palettes/bioslaught.act"
       ],
       "portrait": "portraits/charsMARVEL/Onslaught.png",
-      "source": "charsMARVEL"
+      "source": "charsMARVEL",
+      "parts": {
+        "onslaught.sff": {
+          "size": 34396174,
+          "md5": "02816ff1360af095a9af422e851446f3",
+          "blocks": [
+            {
+              "path": "onslaught.sff.part000",
+              "bytes": 16777216,
+              "md5": "fec7516cb11e7ed68b7db4258aea1aaa"
+            },
+            {
+              "path": "onslaught.sff.part001",
+              "bytes": 16777216,
+              "md5": "98839116290488d59607bc08db9e3c93"
+            },
+            {
+              "path": "onslaught.sff.part002",
+              "bytes": 841742,
+              "md5": "5eabbcd26858bd5f1424c7a2ae63399c"
+            }
+          ]
+        },
+        "onslaught.snd": {
+          "size": 43999148,
+          "md5": "500b6f51852de27ad2ce29e2f0a80d06",
+          "blocks": [
+            {
+              "path": "onslaught.snd.part000",
+              "bytes": 16777216,
+              "md5": "70bac5c955f0fdc1d4702c1352631f68"
+            },
+            {
+              "path": "onslaught.snd.part001",
+              "bytes": 16777216,
+              "md5": "99f6cbe473db6752f105469096915384"
+            },
+            {
+              "path": "onslaught.snd.part002",
+              "bytes": 10444716,
+              "md5": "2163a2361fc723b2576ddbfece8bde59"
+            }
+          ]
+        }
+      }
     },
     {
       "id": "Phoenix",
@@ -1462,7 +1644,6 @@
         "Phoenix.def",
         "Phoenix.sff",
         "Phoenix.air",
-        "Phoenix.snd",
         "Phoenix.cmd",
         "Phoenix_Constants.cns",
         "Phoenix_Common.cns",
@@ -1484,7 +1665,25 @@
         "helpers.cns"
       ],
       "portrait": "portraits/charsMARVEL/Phoenix.png",
-      "source": "charsMARVEL"
+      "source": "charsMARVEL",
+      "parts": {
+        "Phoenix.snd": {
+          "size": 23866055,
+          "md5": "8926106559009ff4039c4db1a02d4cdc",
+          "blocks": [
+            {
+              "path": "Phoenix.snd.part000",
+              "bytes": 16777216,
+              "md5": "28c06733600febc91e300fefce4dd58a"
+            },
+            {
+              "path": "Phoenix.snd.part001",
+              "bytes": 7088839,
+              "md5": "eca75c13d664b6bebfa63fad3c34bd1c"
+            }
+          ]
+        }
+      }
     },
     {
       "id": "PrimeSentinelAttack",
@@ -1636,14 +1835,31 @@
         "RHINO_EOH.def",
         "RHINO_EOH.sff",
         "RHINO_EOH.air",
-        "RHINO_EOH.snd",
         "RHINO_EOH.cmd",
         "RHINO_EOH.cns",
         "RHINO_EOH1.cns",
         "RHINO_EOH05.act"
       ],
       "portrait": "portraits/charsMARVEL/RHINO_EOH.png",
-      "source": "charsMARVEL"
+      "source": "charsMARVEL",
+      "parts": {
+        "RHINO_EOH.snd": {
+          "size": 21970074,
+          "md5": "022d116df603bd38fec8771e5be7872b",
+          "blocks": [
+            {
+              "path": "RHINO_EOH.snd.part000",
+              "bytes": 16777216,
+              "md5": "4b40159b80b997b58f13100570155bb3"
+            },
+            {
+              "path": "RHINO_EOH.snd.part001",
+              "bytes": 5192858,
+              "md5": "4f1cd47312844e5a99ebfedf4c103121"
+            }
+          ]
+        }
+      }
     },
     {
       "id": "rocket",
@@ -2064,7 +2280,6 @@
       "cdnBase": "https://cdn.jsdelivr.net/gh/FightingGameEngine/DemoAssets@main/charsMARVEL/Taskmaster/",
       "files": [
         "Taskmaster.def",
-        "Taskmaster.sff",
         "Taskmaster.air",
         "Taskmaster.snd",
         "Taskmaster.cmd",
@@ -2078,7 +2293,25 @@
         "resident_states.st"
       ],
       "portrait": "portraits/charsMARVEL/Taskmaster.png",
-      "source": "charsMARVEL"
+      "source": "charsMARVEL",
+      "parts": {
+        "Taskmaster.sff": {
+          "size": 29211944,
+          "md5": "3c710e0a1a0ace174d3d556146541def",
+          "blocks": [
+            {
+              "path": "Taskmaster.sff.part000",
+              "bytes": 16777216,
+              "md5": "efc7959790d358ddeca5ccaee49a5a21"
+            },
+            {
+              "path": "Taskmaster.sff.part001",
+              "bytes": 12434728,
+              "md5": "b76004f5dbb98a8bee9025fcc0ec2255"
+            }
+          ]
+        }
+      }
     },
     {
       "id": "Thanos",
@@ -2095,7 +2328,6 @@
         "10ov.st",
         "config.txt",
         "kame.st",
-        "thanos.sff",
         "thanos.air",
         "thanos.snd",
         "par4.act",
@@ -2111,7 +2343,30 @@
         "par11.act",
         "par12.act"
       ],
-      "source": "charsMARVEL"
+      "source": "charsMARVEL",
+      "parts": {
+        "thanos.sff": {
+          "size": 37974800,
+          "md5": "e5645e91d90157fe6068bcf31bb53ea2",
+          "blocks": [
+            {
+              "path": "thanos.sff.part000",
+              "bytes": 16777216,
+              "md5": "b23fa7cf60beb4fa4727a0a56caffde6"
+            },
+            {
+              "path": "thanos.sff.part001",
+              "bytes": 16777216,
+              "md5": "80930f5af5f64f2750ab37926554f87f"
+            },
+            {
+              "path": "thanos.sff.part002",
+              "bytes": 4420368,
+              "md5": "f76f1ee4cb39fd71149ce4bdae0165da"
+            }
+          ]
+        }
+      }
     },
     {
       "id": "TheVision",
@@ -2176,7 +2431,6 @@
       "cdnBase": "https://cdn.jsdelivr.net/gh/FightingGameEngine/DemoAssets@main/charsMARVEL/venom/",
       "files": [
         "Venom.def",
-        "SPRITES/Venom.sff",
         "ANIMATIONS/Venom.air",
         "SOUNDS/Venom.snd",
         "CMND/Venom.cmd",
@@ -2186,7 +2440,35 @@
         "PALETTES/Venom_02.act"
       ],
       "portrait": "portraits/charsMARVEL/venom.png",
-      "source": "charsMARVEL"
+      "source": "charsMARVEL",
+      "parts": {
+        "SPRITES/Venom.sff": {
+          "size": 58193837,
+          "md5": "8cb8b7a45fe474d3943c6b499bd039c8",
+          "blocks": [
+            {
+              "path": "SPRITES/Venom.sff.part000",
+              "bytes": 16777216,
+              "md5": "3fc999f153485c21eded1390409a1172"
+            },
+            {
+              "path": "SPRITES/Venom.sff.part001",
+              "bytes": 16777216,
+              "md5": "36a46021eb84f6de91814504231b4304"
+            },
+            {
+              "path": "SPRITES/Venom.sff.part002",
+              "bytes": 16777216,
+              "md5": "e67a7cede1654d07f4ee38021e5315a0"
+            },
+            {
+              "path": "SPRITES/Venom.sff.part003",
+              "bytes": 7862189,
+              "md5": "07f70ffc329b9d6b1d7dbfa61bbcb09a"
+            }
+          ]
+        }
+      }
     },
     {
       "id": "Warmachine",
@@ -2198,7 +2480,6 @@
       "cdnBase": "https://cdn.jsdelivr.net/gh/FightingGameEngine/DemoAssets@main/charsMARVEL/Warmachine/",
       "files": [
         "Warmachine.def",
-        "Warmachine.sff",
         "Warmachine.air",
         "Warmachine.snd",
         "Warmachine.cmd",
@@ -2211,7 +2492,25 @@
         "Statedef-3.st"
       ],
       "portrait": "portraits/charsMARVEL/Warmachine.png",
-      "source": "charsMARVEL"
+      "source": "charsMARVEL",
+      "parts": {
+        "Warmachine.sff": {
+          "size": 27688328,
+          "md5": "12b5b70e74bdc0aba8bf311e6a6c3f61",
+          "blocks": [
+            {
+              "path": "Warmachine.sff.part000",
+              "bytes": 16777216,
+              "md5": "ba802d7f38e37847946ceaa0dd477461"
+            },
+            {
+              "path": "Warmachine.sff.part001",
+              "bytes": 10911112,
+              "md5": "e4ba4b6ef8adfe9e0b39f02adbc2efe5"
+            }
+          ]
+        }
+      }
     },
     {
       "id": "Wolverine",
