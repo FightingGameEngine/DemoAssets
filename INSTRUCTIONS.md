@@ -244,3 +244,16 @@ git push
 ```
 
 The script only modifies `manifest.json` — it never touches character files.
+
+---
+
+## Oversized files (over 20 MB)? Read SPLITTING.md FIRST
+
+jsDelivr permanently refuses any single file over 20 MB with HTTP 403. Before
+uploading a large .sff/.snd, run:
+
+    python3 tools/split_oversized.py plan --from-api
+
+and follow `SPLITTING.md` (block partitioning: .partNNN files + splits.json +
+the manifest `parts` contract). Never commit a >20 MB file without a splits
+entry — `python3 tools/split_oversized.py verify --enforce` is the guard.
