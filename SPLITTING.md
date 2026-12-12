@@ -1,7 +1,8 @@
 # SPLITTING.md — Oversized files and the block-partitioning scheme
 
-**Status: Phase 1 shipped (docs + tools). Phase 2 (the actual split + game-side
-consumer) is pending — see "Phases" below.**
+**Status: Phase 3 (cutover) SHIPPED 2026-12-12 — commit `07620c4`, verified
+end-to-end; see "Phases" below for the record and the one deliberate
+deviation (oversized originals kept until the cleanup commit).**
 Designed 2026-12-10 after the F-056 audit (game repo:
 `FightingGameEngine-Demo`, FINDINGS.md F-055/F-056).
 
@@ -152,26 +153,59 @@ untouched, players see zero change. Running `split` at this point only ADDS
 parts alongside the originals (harmless but heavy: ~460 MB of new blobs) —
 don't run it before phase 2 unless you want the CDN warm-up.
 
-**Phase 2 — pending (game repo `FightingGameEngine-Demo`, item F-057):** the
-downloader learns the `parts` contract. ONLY AFTER that support is deployed:
+**Phase 2 — SHIPPED 2026-12-12 (game repo `FightingGameEngine-Demo`, item
+F-057):** the downloader consumes the `parts` contract — deployed and
+verified live on production before the cutover.
 
-**Phase 3 — cutover, one atomic commit in this repo:**
+**Phase 3 — SHIPPED 2026-12-12 as commit `07620c4` (one atomic commit:
+39 .partNNN files + splits.json + manifest.json).** The game-side consumer
+(phase 2) was deployed and verified live first, so the cutover gate was
+satisfied. What landed:
 
 ```
-python3 tools/split_oversized.py split            # write .partNNN + splits.json
-python3 tools/split_oversized.py verify           # reassemble + md5, guard scan
-python3 tools/split_oversized.py manifest --apply # inject `parts`, drop oversized from `files`
-git rm "charsMARVEL/Venom/SPRITES/Venom.sff"      # (every oversized original)
-# one commit with all of the above, then push
+python3 tools/split_oversized.py split            # 39 blocks, originals KEPT
+python3 tools/split_oversized.py verify           # 15/15 reassemble + md5
+python3 tools/split_oversized.py manifest --apply # 14 chars -> parts, names out of `files`
+# git rm of the originals: DELIBERATELY DEFERRED (see below)
 ```
 
-`tools/split_oversized.py cutover` chains those steps and refuses to run
-without `--confirm-downloader-support` because **the phase order is load-bearing**:
-removing the originals (or emptying their `files` entries) before the game
-understands `parts` makes those 13 characters undownloadable for everyone.
+**Deliberate deviation — the oversized originals are still on disk.** The
+designed cutover `git rm`s them in the same commit; this cutover kept them
+as a raw-fallback until a real boot of a split character is confirmed by an
+actual player, then a small follow-up commit removes them. Cost: zero (the
+blobs are already in history). The manifest switch is complete either way:
+the oversized names left every `files` list, so no client downloads them
+through the old path; `verify --enforce` passes (every oversized file has a
+splits.json entry) and `plan` reports 15/15 SPLIT.
 
-After the cutover, `plan` must report zero oversized-and-unsupplied files —
-that is also the standing rule:
+**Verification record (2026-12-12):** all 39 parts fetched from jsDelivr at
+the commit pin `@07620c4` — HTTP 200 + md5 byte-identical to the pushed
+blobs, on both `@<sha>` and `@main`; splits.json + manifest.json identical
+@SHA; the served manifest carries exactly 14 `parts` entries / 39 blocks;
+raw.githubusercontent serves the commit instantly (proxy fallback source).
+A real-browser boot against a production build with the production env
+(`ASSETS_GH_REPO=FightingGameEngine/DemoAssets`) captured the parts flow on
+the wire — direct `.../M.O.D.O.K.snd.part000?v=5.r2` block fetches from
+jsDelivr, both md5 layers, VFS inject, engine boot with no error
+(game repo `scripts/verify-parts-production.mjs`, 3/3).
+
+**New jsDelivr behaviour discovered during verification (extends the F-056
+taxonomy): a TRANSIENT 403, body "Package size exceeded the configured limit
+of 50 MB", on one part mid-burst while its three sibling parts from the same
+directory returned 200.** It self-healed within minutes on both `@<sha>` and
+`@main` (no purge needed), the git blob was byte-correct, and
+raw.githubusercontent served the same path 200 throughout. Treat it as an
+edge hiccup under rapid sequential fetches — the consumer's per-block retry
+(3 rounds) + per-block `/api/cdn` proxy fallback covers it by design. Do not
+confuse it with the two PERMANENT F-056 classes (>20 MB files, .cmd files).
+
+`tools/split_oversized.py cutover` still chains split + verify + manifest
++ git rm and refuses to run without `--confirm-downloader-support` because
+**the phase order is load-bearing**: removing the originals (or emptying
+their `files` entries) before the game understands `parts` makes those
+characters undownloadable for everyone.
+
+The standing rule after the cutover:
 
 > **Rule: no file over 20 MB may ever be committed to this repo without a
 > `splits.json` entry.** `verify --enforce` exits non-zero otherwise; wire it
