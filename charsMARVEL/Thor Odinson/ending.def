@@ -10,7 +10,7 @@ spr = ending.sff
 startscene = 0         ;Starting scene number (for debugging)
 
 ;------------------------------------
-[Scene 0] ;winmugen music safety
+[Scene 0] ;music safety
 ; Fade
 fadein.time = 30       ;Time to take for fading in
 ;fadein.col = 0,0,0     ;Use 255,255,255 for white-fade

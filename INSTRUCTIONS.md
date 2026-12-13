@@ -51,7 +51,7 @@ localcoord controls how large the character appears on screen. This is now
 FULLY SUPPORTED — you can add or change localcoord to make characters smaller.
 
 - `localcoord = 320, 240` — Default, characters appear full-size (like Songoku/Vegeta)
-- `localcoord = 640, 480` — Characters appear at 50% size (smaller, like Ikemen Go)
+- `localcoord = 640, 480` — Characters appear at 50% size (smaller)
 - `localcoord = 1280, 720` — Characters appear at 25% size (very small)
 - **No localcoord line** — Defaults to 320,240 (full-size)
 

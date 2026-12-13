@@ -6272,7 +6272,7 @@ trigger1 = NumTarget(950)
 pos = 92, -78
 id = 950
 
-[State 980, TargetBind 2]		; Inaccurate. Should be sprite 5010,1 but that is not a Mugen required sprite
+[State 980, TargetBind 2]		; Inaccurate. Should be sprite 5010,1 but that sprite is not required
 type = TargetBind
 trigger1 = AnimElemNo(0) = [2, 3]
 trigger1 = NumTarget(950)

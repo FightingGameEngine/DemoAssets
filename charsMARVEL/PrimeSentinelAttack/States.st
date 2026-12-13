@@ -2463,5 +2463,5 @@ ignorehitpause=1
 [State -2, Debug]
 type=appendtoclipboard
 trigger1= !ishelper
-text= "\nBy PotS - http://www.mugenguild.com/pots/"
+text= "\nBy PotS"
 ignorehitpause=1

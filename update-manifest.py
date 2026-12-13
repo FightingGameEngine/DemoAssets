@@ -133,7 +133,7 @@ def build_case_insensitive_file_map(folder_path):
 # =============================================================================
 
 def parse_def_file(def_path, char_folder):
-    """Parse a MUGEN .def file and extract metadata + file references.
+    """Parse a character .def file and extract metadata + file references.
 
     Returns dict with keys:
         - name: from [Info] name
@@ -186,7 +186,7 @@ def parse_def_file(def_path, char_folder):
             key = line[:idx].strip().lower()
             value = line[idx+1:].strip()
 
-            # Remove trailing comments. In MUGEN .def files, ; starts a comment,
+            # Remove trailing comments. In .def files, ; starts a comment,
             # but semicolons inside quoted strings are literal.
             if value.startswith('"'):
                 # Find the closing quote - everything after it is a comment
