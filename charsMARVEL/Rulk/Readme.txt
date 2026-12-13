@@ -1,4 +1,4 @@
-Red Hulk or Rulk (Ross Thunderbolt) By Cravd, AJrenalin & Colosse for Mugen 1.0 & above
+Red Hulk or Rulk (Ross Thunderbolt) By Cravd, AJrenalin & Colosse for classic 1.0 & above
 ---------------------------------------------------------------------------------------
 
 The General Ross is the guy who wants to erradicate the Hulk, he got a transfusion from Hulk's blood & become himself an Hulk-type monster, but with red skin. He has some fire-related powers too.
@@ -30,7 +30,7 @@ raging explosion: ~D, DF, F, (z+c or x+a or y+b)
 
 Credits
 --------
--To Elecbyte for Mugen
+-To Elecbyte for classic
 -To Cravd for sprites works & AJrenalin for the alpha version
 -To Volzilla for some sprites effects & general collaboration
 -To Shockdingo for Rulk's voices sounds
@@ -39,6 +39,6 @@ Credits
 -To MGMURROW & Zvitor for some codes
 -To Kyoman for palettes
 -To armin_iuf for all epecial and hypermoves fixing
-_To Mugen Multiverse forum, a great place ;) check here: http://mugenmultiverse.fanbb.net
+_To classic Multiverse forum, a great place ;) check here: http://classicmultiverse.fanbb.net
 
 Hope you'll like the char :)

@@ -1,5 +1,5 @@
  ________________________________________________________________________
-/Blackheart for Mugen             Marvel Super Heroes/Marvel vs. Capcom 2
+/Blackheart for classic             Marvel Super Heroes/Marvel vs. Capcom 2
 
 		    [Sunboy] Versus character series
 			 -<[ Character TWO ]>-
@@ -144,7 +144,7 @@ Jumping: j. Fierce
 
 Fierce/Roundhouse demons: Velocities are randomly generated.
 
-Fierce demons: Mugen does not allow you to damage non-target enemies, so
+Fierce demons: classic does not allow you to damage non-target enemies, so
                 life is drained only for a very brief duration of time.
 
 Armageddon: The meteors fall more quickly and randomly.

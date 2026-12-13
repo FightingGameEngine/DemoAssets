@@ -149,7 +149,7 @@ pausemovetime = 2147483647
 scale = 0,0
 sprpriority = -3
 ontop = 0
-shadow = 0,0,0   ; -1,0,0 the shadow color of the MUGEN stage
+shadow = 0,0,0   ; -1,0,0 the shadow color of the classic stage
 ownpal = 1
 removeongethit = 1
 ignorehitpause = 1
@@ -2068,7 +2068,7 @@ trigger2 = hitcount >= 1
 value = 2052
 
 ;-----------------------------------------------------------------------------
-;Crawler Assault (Mugen Author Seth Zankuten)
+;Crawler Assault (classic Author Seth Zankuten)
 [statedef 3000]
 type = S
 movetype = A

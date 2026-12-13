@@ -1,12 +1,12 @@
 ======================================
 Avengers vs. X-Men
 
-Captain America - Mugen 1.0
+Captain America - classic 1.0
 Version 1.16
 08/30/2013
 
 by Acey
-Infinity Mugen Team - www.infinitymugenteam.com
+Infinity classic Team - www.infinityclassicteam.com
 ======================================
 
 ==============

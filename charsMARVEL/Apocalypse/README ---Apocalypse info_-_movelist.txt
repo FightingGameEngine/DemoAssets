@@ -32,7 +32,7 @@ Zvitor - for allowing me to use some of his custom sprites, codes, sounds and ot
 Z999 - for creating such cool sprites (AoA Apocalypse, Polaris, AoA Cyclops, etc.)
 
 
-I would also like to thank to all of the mugen developers for contributing such characters, stages and other resources, which inspired me so much to join your ranks.
+I would also like to thank to all of the classic developers for contributing such characters, stages and other resources, which inspired me so much to join your ranks.
 And also thanks to you (the fans), for giving support. :D
 
 Hope I didn't forget to credit someone. In that case please contact me for me to amend
@@ -40,14 +40,14 @@ Hope I didn't forget to credit someone. In that case please contact me for me to
 
 For questions, suggestions, or anything similar, you can contact us at:
 
-Mugen Multiverse:		http://mugenmultiverse.fanbb.net
+classic Multiverse:		http://classicmultiverse.fanbb.net
 RobiWanKenObi's email: 		turtlesinbox@gmail.com
-ArkadyRossovitch (Arch)         http://www.infinitymugenteam.com
+ArkadyRossovitch (Arch)         http://www.infinityclassicteam.com
 
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 ;;;;;;;;;DISCLAIMER:;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 
-Apocalypse and all related content are property of Marvel and Capcom. This is a free, non-profitable character made for M.U.G.E.N.
+Apocalypse and all related content are property of Marvel and Capcom. This is a free, non-profitable character made for classic.
 
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 

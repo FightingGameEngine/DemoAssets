@@ -1,6 +1,6 @@
 Sasquatch beta by regisc and armin_iuf
 
-Thank you for downloading from: http://mugenmultiverse.fanbb.net/
+Thank you for downloading from: http://classicmultiverse.fanbb.net/
 
 
 movelist
@@ -19,8 +19,8 @@ DF PK      : SUPER lvl2
 DB KK      : ULTRA
 
 Credits:
-- Elecbyte for Mugen
-- MMV for being the best place for Marvel/DC Mugen and having a friendly community
+- Elecbyte for classic
+- MMV for being the best place for Marvel/DC classic and having a friendly community
 - Ax for the sprite base
 - Whatever Hulk base coding
 - volzzilla for portrait help and feedback

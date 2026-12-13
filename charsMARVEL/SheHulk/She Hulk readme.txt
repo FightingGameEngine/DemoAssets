@@ -1,6 +1,6 @@
 She Hulk by cravd, Arkady, Mistah Jorge, Shining and volzzilla
 
-Thank you for downloading from http://mugenmultiverse.fanbb.net/
+Thank you for downloading from http://classicmultiverse.fanbb.net/
 
 Sprites: cravd, Shining, Arkady, volzzilla
 Coding: Arkady, Mistah Jorge
@@ -23,7 +23,7 @@ D, DF, F + KK - Hyper Flip Kick
 
 Additional Credits
 ========
-Elecbyte for the creation of Mugen
+Elecbyte for the creation of classic
 Marvel for creating She Hulk
-MMV (Mugen Multiverse) Community. The best forum community for Mugen when it comes
-	to having fun with Mugen and my inspiration for all things I do in Mugen
+MMV (classic Multiverse) Community. The best forum community for classic when it comes
+	to having fun with classic and my inspiration for all things I do in classic

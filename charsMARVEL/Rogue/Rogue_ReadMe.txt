@@ -1,12 +1,12 @@
 ======================================
 Avengers vs. X-Men
 
-Rogue - Mugen 1.0
+Rogue - classic 1.0
 Version 1.16
 09/05/2013
 
 by Acey
-Infinity Mugen Team - www.infinitymugenteam.com
+Infinity classic Team - www.infinityclassicteam.com
 ======================================
 
 ==============
@@ -235,9 +235,9 @@ Name		Special Attack		Hyper Attack	      	Attribute
 ==============
 Special Thanks
 ==============
-* Infinity Mugen Team for character testing and kicking butt
+* Infinity classic Team for character testing and kicking butt
 * Kong for ripping thousands of sprites, sounds and converting all the MvC2
-  characters into Mugen.
+  characters into classic.
 * Laspacho for doing some heavy work in helping to get the jacket color
   separated.
 * Prime Op, Hecbator & Sei for the character name icons

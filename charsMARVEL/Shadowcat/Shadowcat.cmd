@@ -693,7 +693,7 @@ time = 1
 ; -[ Artificial Intelligence ]-
 ;---------------------------------------------------------------------------
 [Statedef -1]
-;delete these two codes for winmugen version
+;delete these two codes for legacy engine version
 [State -1, AI Activation]
 type = varset
 triggerall = AILevel > 1
@@ -711,10 +711,10 @@ trigger2 = roundstate != 2
 v = 0
 value = 0
 
-;Winmugen version
-;delete the two codes above for winmugen version
-;(plus change mugen version from 1.0 to 0 in .def)
-; and use this code for winmugen version AI
+;legacy engine version
+;delete the two codes above for legacy engine version
+;(plus change classic version from 1.0 to 0 in .def)
+; and use this code for legacy engine version AI
 ;[State -1, AIActivate]
 ;type = VarSet
 ;triggerall = RoundState != 3

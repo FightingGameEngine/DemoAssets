@@ -274,7 +274,7 @@ var(59) = 1
 
 ; Feel free to move this controller to your character's intro state for slightly better efficiency.
 ; Note that it may give P2 a slight unfair advantage in simul team vs mode, so you
-; may want to disable it.  But then, since when has Mugen been about fairness? =P
+; may want to disable it.  But then, since when has classic been about fairness? =P
 [State -3, Unfair]; Is this reliable?
 type = VarSet
 trigger1 = !RoundState
@@ -306,7 +306,7 @@ SuperMoveTime = 999999999
 ; character, then all you need to do is temporarily disable this controller.
 ; Or, if you want to permanently disable this controller in Training mode,
 ; then you could use the Training mode detection code available on my site
-; ( http://www.shinmugen.net/winane/ ), and then just add a "(var(59)&63)>30"
+; ( http://www.shinclassic.net/winane/ ), and then just add a "(var(59)&63)>30"
 ; triggerall to this controller.
 [State -3, AI Helper]
 type = Helper
@@ -349,10 +349,10 @@ StateNo = 9743
 PauseMoveTime = 999999999
 SuperMoveTime = 999999999
 
-; According to Roque, this method works in Linux Mugen version 2002.04.14,
+; According to Roque, this method works in Linux classic version 2002.04.14,
 ; whereas the old humanly-impossible commands method does not.
 ; It is very important that this controller NOT be moved to State -2.
-; Note that this part won't work if AI.Cheat is turned off in mugen.cfg.
+; Note that this part won't work if AI.Cheat is turned off in classic.cfg.
 ;[State -3, XOR]
 ;type = VarSet
 ;triggerall = var(59)!=1

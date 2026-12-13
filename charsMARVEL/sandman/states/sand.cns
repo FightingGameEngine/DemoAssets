@@ -13947,7 +13947,7 @@ trigger1 = Time >= 18
 
 
 ;===================================================================
-;Recovery Roll - Based on mugenguild code snippet & Flowagirl archives 
+;Recovery Roll - Based on classicguild code snippet & Flowagirl archives 
 ;====================================================================
 [Statedef 6500]
 type = L

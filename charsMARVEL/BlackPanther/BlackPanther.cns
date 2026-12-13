@@ -7773,7 +7773,7 @@ SuperMoveTime = 2147483647
 ; working on the character, then all you need to do is temporarily disable
 ; this controller.  Or, if you want to permanently disable this controller in
 ; Training mode, then you could use the Training mode detection code available
-; from my site ( http://www.mugenguild.net/~winane/ ), and then just add a
+; from my site ( http://www.classicguild.net/~winane/ ), and then just add a
 ; "(var(59)&63)>30" triggerall to this controller.
 ; Alternatively, you can just set "Dummy control" to "Manual", press a P2 button
 ; to kill the AI helper, and then set dummy control back to "Cooperative".  (In

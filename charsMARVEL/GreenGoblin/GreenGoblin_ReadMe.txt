@@ -1,12 +1,12 @@
 ======================================
 Super Marvel vs. Capcom - Eternity of Heroes
 
-Green Goblin - Mugen 1.0
+Green Goblin - classic 1.0
 Version 1.0
 *10/08/2011
 
 by Acey
-Infinity Mugen Team - www.infinitymugenteam.com
+Infinity classic Team - www.infinityclassicteam.com
 Vocals provided by Dave Littler, aka god_king
 ======================================
 

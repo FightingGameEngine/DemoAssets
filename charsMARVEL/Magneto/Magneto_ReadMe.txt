@@ -1,13 +1,13 @@
 ======================================
 Avengers vs. X-Men
 
-Magneto - Mugen 1.0
+Magneto - classic 1.0
 Version 1.16
 08/31/2013
 
 by ZVitor
 Smart Palette by JETthePHOENIX
-Infinity Mugen Team - www.infinitymugenteam.com
+Infinity classic Team - www.infinityclassicteam.com
 ======================================
 
 ==============

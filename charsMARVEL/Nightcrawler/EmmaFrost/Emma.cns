@@ -12,7 +12,7 @@
 ;var(11)=Nível de dificuldade
 ;var(13)=Força do combo (hits)
 ;var(14)=Contador do Advanced-Guard
-;var(17)=Estou em DOS (par) ou WinMugen? (ímpar) - número do screen pack
+;var(17)=Estou em DOS (par) ou Winclassic? (ímpar) - número do screen pack
 ;var(18)=Danger - para o contador de hit
 ;var(19)=Score
 ;var(20)=AI

@@ -1,4 +1,4 @@
-Thank you for downloading from: http://mugenmultiverse.fanbb.net/
+Thank you for downloading from: http://classicmultiverse.fanbb.net/
 
 M.O.D.O.K by volzzilla, Pilgrim, and flammableking
 
@@ -10,7 +10,7 @@ M.O.D.O.K stands for Mechanized Organism Designed Only for Killing
 Special Thanks from volzzilla
 -----
 *To Pilgrim: Thank you so much for taking all my new sprites and coding them up into
-this new version of the Mugen Character. After the leak happened, I had all this work,
+this new version of the classic Character. After the leak happened, I had all this work,
 but no one to work with and was beginning to lose faith an official version would happen.
 Then you added some of your own sprites to make him even better. Without you, this
 release would not be possible. Thank you for that, and thank you for being such a good
@@ -108,14 +108,14 @@ Heka for one of the Body attack animations
 O'Ilu for some clsn fixes and tweak to the acid gun effect
 Loganir for the use of beam FX from Cyclops
 Kyoman for the new palettes
-Elecbyte for Mugen
+Elecbyte for classic
 Marvel for the creation of the character through their comics
 Whoever we may have forgotten to mention
 
 Note
 ----
 He is not meant to be thought of as MvC3 accurate in any capacity. There are some things 
-from the MvC3 version that inspired certain concepts for his Mugen existence, but that 
+from the MvC3 version that inspired certain concepts for his classic existence, but that 
 is it, inspiration only.
 
 Whats left

@@ -1,12 +1,12 @@
 ======================================
 X-Men: Second Coming
 
-Gambit - Mugen 1.0
+Gambit - classic 1.0
 Version 1.0
 *10/18/11
 
 by DarkCipherLucius & Acey
-Infinity Mugen Team - www.infinitymugenteam.com
+Infinity classic Team - www.infinityclassicteam.com
 ======================================
 
 ==============

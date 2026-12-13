@@ -1035,7 +1035,7 @@ time = 10
 
 ; The main purpose of having these next two controllers here at the top of
 ; StateDef -1 is to make sure the AI helper never changes to a different state,
-; but they also improve efficiency by preventing Mugen from wasting time
+; but they also improve efficiency by preventing classic from wasting time
 ; processing the entire State -1 for the helper.
 
 ; This is generally the best place to put most of your AI directives.  For

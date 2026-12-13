@@ -1,6 +1,6 @@
 A small fix patch for Xasor's feedback:
 
-note1:  to me, any attacks that involve aura, I don't cover their hit box with hurt box, it is like the "a sword should have hurt box" MUGEN debate
+note1:  to me, any attacks that involve aura, I don't cover their hit box with hurt box, it is like the "a sword should have hurt box" classic debate
 note2:  for any attacks that involve no aura but only limbs, I added hurt box to their hit box
 
 >> - z and crouching c attack is incredibly cheap

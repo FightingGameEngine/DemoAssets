@@ -2,7 +2,7 @@
 ____________>>>>>>>> THE MIGHTY THOR - God of Thunder <<<<<<<<<<_______________________
 	By LOGANIR (weapon.x@ig.com.br) & BLACK DRAGON (wbbio@ig.com.br)
 
-0.93 version -01/01/2006      DOS & WINMUGEN  COMPÁTIVEL
+0.93 version -01/01/2006      DOS & WINclassic  COMPÁTIVEL
 
 *GAMEPLAY :  VS style... com algumas customizações :P
 *NOTE: O estilo de sparks/fx e jogabilidade não correspondem aos que serão usados no projeto final dos games (MvsC3/DcvsM)
@@ -240,12 +240,12 @@ TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT
 LOGANIR:
 =======================================================================
 - O verdadeiro e único DEUS, por me dar inspiração todos os dias \o/
-- Elecbyte pelo  Mugen
+- Elecbyte pelo  classic
 - Marvel Comics:
 StanLee, JackKirby, WaltSimonson, JohnBuscema pelos trabalhos inspiradores do Thor
 - BlackDragon, parceiro :)...... pela grande ajuda na edição
 
-- MVSC3 Mugenesis team,  DCvsM team  e  WarmachineMadness forums em especial:
+- MVSC3 Genesis team,  DCvsM team  e  WarmachineMadness forums em especial:
 Buyog,  Magus,  Midnight Spirit, SuperVenom, WarmachineX pelos feedbacks e backups 
 - Galera dos foruns mgbr & mfg pelos bug reports, valeu mesmo..
 
@@ -253,7 +253,7 @@ Buyog,  Magus,  Midnight Spirit, SuperVenom, WarmachineX pelos feedbacks e backu
 - Chris Vaughan pelo mehor site do Thor na net, todas as vozes do J.Rhys Davies vieram de http://www.immortalthor.net/
 - DG pelo feedback e dicas, também liberou seus chars de referência...Mjolnir isolando o P2 de perto é baseado no Ryu,  thanks pro GGN também pelo conceito! :)
 - Erradicador por alguns sparks do Cable e os feedbacks, me deu uma ajuda com os códigos do superarmor.... valeu mano!
-- IxnayDK pelo feedback e  dicas pro Thor funcionar no LinuxMugen
+- IxnayDK pelo feedback e  dicas pro Thor funcionar no Linuxclassic
 - Ilusionista pelo feedback e sugestões pros nomes  mitológicos dos golpes,  movimentos e bases
 - JaguarHX pelos brainstorm e sugestões pro Thor, ainda pretendo implentar algumas delas  na versão final 
 - McCready pelo WinKO bg effeito e os feedbacks... valeu !
@@ -279,8 +279,8 @@ Sim, o Thor é um milkshake de efeitos  :P
 BLACK DRAGON:
 ===============================================================================
 - A Deus por tudo de bom que tenho em minha vida
-- Elecbyte for Mugen
-- A toda equipe Mugenesis e time MVSC3 por seus comentários e apoio
+- Elecbyte for classic
+- A toda equipe Genesis e time MVSC3 por seus comentários e apoio
 - Aos já citados acima pelo Loganir por toda a ajuda que nos foi dada neste projeto
 - Jaguarx e Erradicator por todas as suas idéias e incentivos
 - Ao mala do meu irmão que vive dando palpite mas que nunca me deixa desanimar  
@@ -295,7 +295,7 @@ TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT
 * Thor é propriedade da Marvel comics.
 * Alguns gráficos são propriedade da Capcom, Sammy e Tasofro.
 
-*Galera do mugen...... Não hospede este character sem autorização prévia, e sobre
+*Galera do classic...... Não hospede este character sem autorização prévia, e sobre
 permissões ou qualquer coisa relativa ao character: 
 weapon.x@ig.com.br
 ;)

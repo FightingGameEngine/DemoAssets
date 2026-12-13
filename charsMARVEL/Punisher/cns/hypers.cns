@@ -3573,8 +3573,8 @@ time = 50
 movetime = 1
 ;ignorehitpause =
 ;persistent =
-;endcmdbuftime = (winmugen only)
-;pausebg =  (winmugen only)
+;endcmdbuftime = (legacy engine only)
+;pausebg =  (legacy engine only)
 
 
 

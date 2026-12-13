@@ -1,12 +1,12 @@
 ======================================
 Avengers vs. X-Men
 
-Storm - Mugen 1.0
+Storm - classic 1.0
 Version 1.16
 09/03/2013
 
 by Alucard & WhiteMagic2002
-Infinity Mugen Team - www.infinitymugenteam.com
+Infinity classic Team - www.infinityclassicteam.com
 ======================================
 
 ==============

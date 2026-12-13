@@ -1060,7 +1060,7 @@ forceair = 0
 ;--------------------------------------------------
 
 
-; if you're making a 10ov.st and copied the statedef -2 in it's entirety, uncomment this strcl so e.g. the hitpauses in both mugen versions would be the same
+; if you're making a 10ov.st and copied the statedef -2 in it's entirety, uncomment this strcl so e.g. the hitpauses in both classic versions would be the same
 [State ME AM USING 1.0]
 type = VarSet
 trigger1 = var(49) != 1

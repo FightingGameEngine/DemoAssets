@@ -1,12 +1,12 @@
 ======================================
 Avengers vs. X-Men
 
-Spiderman - Mugen 1.0
+Spiderman - classic 1.0
 Version 1.16
 08/27/2013
 
 by ZVitor & Acey
-Infinity Mugen Team - www.infinitymugenteam.com
+Infinity classic Team - www.infinityclassicteam.com
 ======================================
 
 ==============

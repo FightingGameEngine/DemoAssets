@@ -1,6 +1,6 @@
 Jyuzumaru by Ikaruga
 "To Six" Edit by Duracelleur - 13.03.06
-http://www.duracelleur.com/mugen
+http://www.duracelleur.com/classic
 
           `.-://:`   `.:+//o.                     
         -////++ooo:  :mdhhdhh                     

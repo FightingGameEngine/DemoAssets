@@ -1,9 +1,9 @@
-[The Unlimited] Proudly Present to You, A Marvel Comics MUGEN Creation:
+[The Unlimited] Proudly Present to You, A Marvel Comics classic Creation:
 
 -----------------------------------------------------
 DEADPOOL!!! The World (In)Famous Merc with a Mouth!!!
 -----------------------------------------------------
-<Version 1.0> Christmas Gift to the MUGEN World!
+<Version 1.0> Christmas Gift to the classic World!
 
 ----------
 The Basics

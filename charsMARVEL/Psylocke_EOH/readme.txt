@@ -7,7 +7,7 @@
     ..::                                                    ..;;ii;;..      ii..                      
   ..::                                                ::;;ii;;..            ;;;;..................    
 ..::                                            ..;;ii::..                    ..iiiiffffffffffffjjii  
-::..        http://infinitymugenteam.com/     ..,,ii....                        ..iifffffffffffffftt..
+::..        http://infinityclassicteam.com/     ..,,ii....                        ..iifffffffffffffftt..
   ::..                                              ..;;;;....              ..;;;;;;;;;;;;;;;;;;;;    
     ::..         Share & Create                           ,,;;;;....        ii..                      
       ::......................................................;;iiii;;..    ;;,,                      
@@ -25,14 +25,14 @@
 ----------------------------------------------------------------------------------------------
 
 Created by: Cray (a.k.a. Sabaki)
-Currently for Winmugen only
+Currently for legacy engine only
 
 Sprites used for this creation are:
 1) Marvel vs Capcom 2 
 2) XCOTA
 3) CvS 2
 
-Sprites rips are from Pao de Mugen, as well as from Kong's site. Sounds & vocals are ripped by 
+Sprites rips are from Pao de classic, as well as from Kong's site. Sounds & vocals are ripped by 
 Whitemagic2000 & Cloudius, both used with permission. 
 
 Note about O.S.: Feel free to use anything from this character (sprite, coding, etc.); my coding
@@ -44,8 +44,8 @@ sure to credit me.
 
 First off, let me thank you for downloading my latest work, Psylocke. Being a fan of Psylocke 
 during the '90s when I used to read comics, as well as when I used play her in video games she 
-appears in, I really jumped on the chance to convert her to mugen for the sake of Super MvC: 
-Eternity of Heroes. Being my fourth character I've made for mugen, I got a chance to work on 
+appears in, I really jumped on the chance to convert her to classic for the sake of Super MvC: 
+Eternity of Heroes. Being my fourth character I've made for classic, I got a chance to work on 
 improving my coding with her; since she's been made for Capcom, there's already a "standard" on
 how she's to play MvC style, so I had to use my limited coding skills to try and not stray too 
 far off course.
@@ -92,9 +92,9 @@ May 11th 2009
 
 Infinity = Continued support and beta testing
 
-Infinity Mugen Team = Teamwork & support
+Infinity classic Team = Teamwork & support
 
-Pao de Mugen = sprites
+Pao de classic = sprites
 
 Kong = Additional Sprites
 

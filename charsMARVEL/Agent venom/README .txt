@@ -259,7 +259,7 @@ command = a+b+c
 
 "Thanks for all the people who believe in my work"
 
-"Thanks to Mugenmultiverse for the support and good comments."
+"Thanks to classicmultiverse for the support and good comments."
 
 "Thanks to my family"
 
@@ -283,16 +283,16 @@ Thanks to borewood2013 for the help..
 - Volzilla for CVG arrows
 - FlowaGirl and Ethan Lives for Hyper Background K.O
 - Spooky77 for creating CVG United and being the webmaster
-- Elecbye for creating Mugen and credit towards using some of their help files
+- Elecbye for creating classic and credit towards using some of their help files
 - Capcom and SNK for creating the bulk of the sprites that are later edited into all
-Mugen characters we love
+classic characters we love
 - VirtualTek for creating Fighter Factory. This helps bring those sprites to life
 - K.O.D for his awesome clsn tutorial 
 -Anyone who wasn't mention or I forgot.
 -----------------------------------------------------------------------------------
 
 
-Due to my inexperience with coding and mugen in general, I am expecting plenty of bugs and gameplay mechanics 
+Due to my inexperience with coding and classic in general, I am expecting plenty of bugs and gameplay mechanics 
 oversights.the coding (Mainly look at what other people have done, change it a 
 little bit and put it in there). I consider none of these codes to be my original work. I guess frankencoding would be
 my word for it.

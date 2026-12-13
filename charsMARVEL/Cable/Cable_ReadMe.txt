@@ -1,12 +1,12 @@
 ======================================
 X-Men: Second Coming
 
-Cable - Mugen 1.0
+Cable - classic 1.0
 Version 1.0
 10/13/2011
 
 by Acey & Kong
-Infinity Mugen Team - www.infinitymugenteam.com
+Infinity classic Team - www.infinityclassicteam.com
 ======================================
 
 ==============
@@ -115,7 +115,7 @@ Palettes
 ==============
 Special Thanks 
 ==============
-* Kong for converting all the MvC2 characters into Mugen.
+* Kong for converting all the MvC2 characters into classic.
 * ZVitor for being a great Project Leader on X-Men: Second Coming.
-* Infinit Mugen Team for being a strong and supportive team.
+* Infinit classic Team for being a strong and supportive team.
 * obsidian for creating the great 4th hyper attack for Hope.

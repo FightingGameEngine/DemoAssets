@@ -1,12 +1,12 @@
 ======================================
 Super Marvel vs. Capcom - Eternity of Heroes
 
-Incredible Hulk - Mugen 1.0
+Incredible Hulk - classic 1.0
 Version 1.1
 *10/08/11
 
 by Acey & Kong
-Infinity Mugen Team - www.infinitymugenteam.com
+Infinity classic Team - www.infinityclassicteam.com
 ======================================
 
 ==============

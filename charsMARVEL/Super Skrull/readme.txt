@@ -2,12 +2,12 @@ DC/Marvel Template Characters
 Version: 2.0 {24 April 2008}
 
 Created by Buyog2099
-for the MUGEN DC vs Marvel project
+for the classic DC vs Marvel project
 -----------------------------------------------------------------------
 
 These template characters have been developed to help new character creators to quickly build something 
 that fits the style of the DC vs Marvel game. It only has a few character sprites, but includes all of 
-the MUGEN-required get-hit sprites as well as custom animations in support of many characters' special
+the classic-required get-hit sprites as well as custom animations in support of many characters' special
 attacks (e.g. burned, shocked, turned to stone, frozen, even Midnight Bliss although Demitri isn't 
 in the game. =P). Note that I didn't add the heads to the get-hit sprites... that's intentional, so
 please don't report it as a bug. ;)
@@ -41,7 +41,7 @@ b,b:  Dash Back (also works by pressing all three punch buttons while holding ba
 
 
 NOTE
-My characters are developed entirely on WinMUGEN; I have no idea if they'll even work right on DOS MUGEN,
+My characters are developed entirely on legacy engine; I have no idea if they'll even work right on DOS classic,
 because I don't have a computer that will run it anymore. If it works for you, great; if not, sorry. :(
 
 
@@ -70,5 +70,5 @@ CREDITS
 
 LINKAGE
 Buyog's email:            buyog2099@yahoo.com
-Buyog's webspace:         http://www.buyog.com/MUGEN
+Buyog's webspace:         http://www.buyog.com/classic
 Scruffy Dragon webspace:  http://www.scruffydragon.com

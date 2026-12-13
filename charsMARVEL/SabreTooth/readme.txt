@@ -4,7 +4,7 @@ Sabretooth By ZVitor and Sei v1.0
 December 2010
 
 Move list:
-http://www.projectx.infinitymugenteam.com/
+http://www.projectx.infinityclassicteam.com/
 Second Coming - Characters
 or
-http://mugenguild.com/forumx/index.php?topic=123747.0
+http://classicguild.com/forumx/index.php?topic=123747.0

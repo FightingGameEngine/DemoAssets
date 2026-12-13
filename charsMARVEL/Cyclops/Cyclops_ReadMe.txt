@@ -1,14 +1,14 @@
 ======================================
 Avengers vs. X-Men
 
-Cyclops - Mugen 1.0
+Cyclops - classic 1.0
 Version 1.16
 08/30/2013
 
 by ZVitor
 Smart Palette by Acey
 
-Infinity Mugen Team - www.infinitymugenteam.com
+Infinity classic Team - www.infinityclassicteam.com
 ======================================
 
 ==============

@@ -104,10 +104,10 @@ Special Thanks to:
 - Trexrell and Yin for additional support
 - The Arlequin for the Hyper port concept
 - Spooky77 for creating CVG United and being the webmaster
-- The entire forum community at CVG United for being the best Mugen community out there
-- Elecbye for creating Mugen and credit towards using some of their help files
+- The entire forum community at CVG United for being the best classic community out there
+- Elecbye for creating classic and credit towards using some of their help files
 - Capcom and SNK for creating the bulk of the sprites that are later edited into all
-Mugen characters we love
+classic characters we love
 - VirtualTek for creating Fighter Factory. This helps bring those sprites to life
 - K.O.D for his awesome clsn tutorial (i've lost track of how many times aa250 has
 recommended it)

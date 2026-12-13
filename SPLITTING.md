@@ -1,8 +1,8 @@
 # SPLITTING.md — Oversized files and the block-partitioning scheme
 
 **Status: Phase 3 (cutover) SHIPPED 2026-12-12 — commit `07620c4`, verified
-end-to-end; see "Phases" below for the record and the one deliberate
-deviation (oversized originals kept until the cleanup commit).**
+end-to-end (see "Phases" below). CLEANUP LANDED 2026-12-13 — the 15 oversized
+originals are `git rm`'d and the full-CDN download census passes 87/87.**
 Designed 2026-12-10 after the F-056 audit (game repo:
 `FightingGameEngine-Demo`, FINDINGS.md F-055/F-056).
 
@@ -169,14 +169,16 @@ python3 tools/split_oversized.py manifest --apply # 14 chars -> parts, names out
 # git rm of the originals: DELIBERATELY DEFERRED (see below)
 ```
 
-**Deliberate deviation — the oversized originals are still on disk.** The
-designed cutover `git rm`s them in the same commit; this cutover kept them
-as a raw-fallback until a real boot of a split character is confirmed by an
-actual player, then a small follow-up commit removes them. Cost: zero (the
-blobs are already in history). The manifest switch is complete either way:
-the oversized names left every `files` list, so no client downloads them
-through the old path; `verify --enforce` passes (every oversized file has a
-splits.json entry) and `plan` reports 15/15 SPLIT.
+**Follow-up completed 2026-12-13 — the oversized originals are gone.** The
+cutover deliberately kept them as a raw-fallback until the parts path was
+confirmed; after the grace period (jsDelivr @main fully propagated, full-CDN
+download census 87/87 with every file md5-verified against the tree), a
+follow-up commit `git rm`'d the originals. Cost: zero (the blobs remain in
+history for forensic checks). The manifest switch was complete from day one:
+the oversized names left every `files` list at the cutover, so no client ever
+downloaded them through the old path; `verify --enforce` still passes (every
+oversized file has a splits.json entry) and `plan` reports 15/15 SPLIT from
+splits.json alone.
 
 **Verification record (2026-12-12):** all 39 parts fetched from jsDelivr at
 the commit pin `@07620c4` — HTTP 200 + md5 byte-identical to the pushed

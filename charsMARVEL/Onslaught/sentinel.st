@@ -8991,7 +8991,7 @@ trigger6 = !NumHelper(1206) && NumHelper(1207)
 trigger6 = Helper(1207), Var(1)
 var(1) = 1
 
-; Source: http://mugenguild.com/forumx/index.php?topic=8060.0
+; Source: http://classicguild.com/forumx/index.php?topic=8060.0
 ; Finds the X component of the vector Player, EnemyNear
 ; Formula to find the components of a given vector AB
 ; V(x) = B(x) - A(x)

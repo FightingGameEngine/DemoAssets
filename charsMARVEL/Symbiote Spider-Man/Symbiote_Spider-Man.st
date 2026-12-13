@@ -3328,7 +3328,7 @@ value = 50
 
 ;-------------------------------------------------------------------------------
 
-; Air Dive Kick 1 (Mugen Author Cray)
+; Air Dive Kick 1 (classic Author Cray)
 [Statedef 670]
 type    = A
 movetype= A

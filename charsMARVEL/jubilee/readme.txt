@@ -33,7 +33,7 @@ Jin Kazama: for letting me use his P2stateno codes and also for making the best 
 Gou-San: for MVC Jubilee fireworks' codes.
 
 Special Credit:
-Ryokucha: for making excellent custom hitstates that bring me closer to acheiving a mugen vs engine.
+Ryokucha: for making excellent custom hitstates that bring me closer to acheiving a classic vs engine.
 Luvly Angel: where ever Luvly Angel is now, Thank you, you made the easiest super jumping code that 
 works with a characters own vertical acceleration,
 (If someone can get a hold of them please let me know)

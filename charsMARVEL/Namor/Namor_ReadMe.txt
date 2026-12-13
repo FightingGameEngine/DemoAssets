@@ -1,7 +1,7 @@
 ======================================
 Avengers vs. X-Men
 
-Namor - Mugen 1.0
+Namor - classic 1.0
 Version 1.16
 09/01/2013
 
@@ -10,7 +10,7 @@ Code by ZVitor
 Voice Acting by ShockDingo
 Smart Palette by Acey
 
-Infinity Mugen Team - www.infinitymugenteam.com
+Infinity classic Team - www.infinityclassicteam.com
 ======================================
 
 ==============
@@ -183,4 +183,4 @@ call them our friends.
 
 - email: Alfonsocm82@yahoo.com
 
-- Website: http://www.SicGraphicsMugen.darkbb.com
+- Website: http://www.SicGraphicsclassic.darkbb.com

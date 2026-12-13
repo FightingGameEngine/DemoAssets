@@ -1,5 +1,5 @@
 -------------------------------------------------------------------------------------------------------------------
-Ultron Mugen Character by McCready,Enzo & Magus 
+Ultron classic Character by McCready,Enzo & Magus 
 http://www.scruffydragon.com (click on the adds ;) )
 Version  0.9
 Got it from http://www.scruffydragon.com
@@ -12,8 +12,8 @@ several times to become Ultron-5. He then went on to organize the second incarna
 the guise of the Crimson Cowl, and battled Pym and his teammates in the Avengers.
 -----------------------------------------------------------------------------------------------------------------
 
-This character only has been tested over Winmugen.
-On mugen 1.0 if you are using a high resolution (more than 1024x768) and your PC sucks, it maybe "lag" a bit when there are 
+This character only has been tested over legacy engine.
+On classic 1.0 if you are using a high resolution (more than 1024x768) and your PC sucks, it maybe "lag" a bit when there are 
 a lot of helpers or explods on screen. 
 
 ----------------------------------------------
@@ -169,12 +169,12 @@ Credits and Thanks:
 ----------------------------------------------
 McCready says:
 
-It´s been a loooooooong time since I had the idea to make this team wip over at Mugenesis site. The guys there helped on the 
+It´s been a loooooooong time since I had the idea to make this team wip over at Genesis site. The guys there helped on the 
 first few weeks with a few sprites, but they didnt have time, so Ultron became a wip by me & Enzo. 
 
 We did most of the sprite work like this: I drew, he shaded.
 
-Since I haven't got time for Mugen these days, this release is thanks to Magus, that worked A LOT on code, some sprites and graphics. 
+Since I haven't got time for classic these days, this release is thanks to Magus, that worked A LOT on code, some sprites and graphics. 
 
 Thanks man!
 
@@ -184,7 +184,7 @@ Assistant spriters for Ultron:
 -X-boy
 -Mambojambo
 -Rafael Ratão
-+ Some others from Mugenesis that I can´t remember (sorry guys, remind me so I can credit you.) 
++ Some others from Genesis that I can´t remember (sorry guys, remind me so I can credit you.) 
 
 
 Additional thanks to Scruffydragon coders:
@@ -197,7 +197,7 @@ The rest:
 - Additional code take it with permission or from open source persons like; Pots, Flowagirl, Splode, Myztick Blaze etc...
 - Marvel for create Ultron.
 - Capcom for the sprites of Dr Doom, Sabretooth, cable and others and a lot of other effects from other chars that we used.
-- Electbyte for Mugen.
+- Electbyte for classic.
 - VirtualTek creeators of Fighter Factory. 
 
 Contact:
@@ -209,7 +209,7 @@ Contact:
 VERY IMPORTANT
 ----------------------------------------------
 
-Please, people owner of Mugen comunities:
+Please, people owner of classic comunities:
 - I dont like the unauthorized backups on anothers servers, I paid my own hosting and my server has the potency 
   to allow a lot of downloads, so, please dont upload this character somewhere else. Avoid that I take the decicion of
   never release a newer version of the char or another of my chars, and that will be a shame because I have a 

@@ -6,7 +6,7 @@
 name = "Thanos"        ;Name of character
 displayname = "Thanos" ;Name of character to display
 versiondate = 01,08,2016    ;Version date of character (MM-DD-YYYY)
-mugenversion = 1.0   ;Version of M.U.G.E.N character works on
+mugenversion = 1.0   ;Version of classic character works on
 author = "The_None"         ;Edited by "Mexican Cactus" (Turn off all the "funny" things of thanos, make him more serious)
 edit by = "Axellord"
 pal.defaults = 4,1,5,6,11,12,8,9,3,2,10,7      ;Default palettes in order of preference

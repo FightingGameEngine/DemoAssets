@@ -1,4 +1,4 @@
-; common state File For m.u.g.e.n beta 2002.04.14
+; common state File For classic beta 2002.04.14
 ;
 ; system variables Usage
 ; ----------------------
@@ -13,7 +13,7 @@
 ;                    velocity of player just before hitting the ground.
 ;                    Used in state 5080 For storing the anim # to Display.
 
-; the Following states have special handling within mugen, and should be
+; the Following states have special handling within classic, and should be
 ; overridden with caution:
 ; jump start (40): airjumping bookkeeping at time = 0
 ; all guard states (120-155): guard handling throughout state

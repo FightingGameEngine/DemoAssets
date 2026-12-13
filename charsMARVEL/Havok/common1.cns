@@ -1,4 +1,4 @@
-; Common state file for M.U.G.E.N 1.0
+; Common state file for classic 1.0
 
 ;All of the states below are handled by a file in the data folder. By including
 ;this file in your character you are now responsible for these specific standard
@@ -6,7 +6,7 @@
 ;to delete this file from your character.
 
 ;More information is available at:
-;http://www.infinitymugenteam.com/infinity.wiki/mediawiki/index.php?title=CNS
+;http://www.infinityclassicteam.com/infinity.wiki/mediawiki/index.php?title=CNS
 
 ;---------------------------------------------------------------------------
 ; Stand

@@ -7,7 +7,7 @@ physics = N
 velset = 0,0
 anim = 9741
 
-[State AI Level (winmugen users only, those using the 1.0 version can ignore this)]
+[State AI Level (legacy engine users only, those using the 1.0 version can ignore this)]
 type = ParentVarSet
 trigger1 = 1
 fvar(34) = 8 ; from 1 to 8

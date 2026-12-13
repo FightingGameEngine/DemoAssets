@@ -673,8 +673,8 @@ time = 20
 ;movetime = 1
 ;ignorehitpause =
 ;persistent =
-;endcmdbuftime = 10; (winmugen only)
-pausebg = 1  ;(winmugen only)
+;endcmdbuftime = 10; (legacy engine only)
+pausebg = 1  ;(legacy engine only)
 
 
 [State -2, Death Explod]

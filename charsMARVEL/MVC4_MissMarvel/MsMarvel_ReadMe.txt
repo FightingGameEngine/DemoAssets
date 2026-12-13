@@ -1,12 +1,12 @@
 ======================================
 Avengers vs. X-Men
 
-Ms. Marvel - Mugen 1.0
+Ms. Marvel - classic 1.0
 Version 1.16
 09/05/2013
 
 by UltraRoboNinja & ZVitor
-Infinity Mugen Team - www.infinitymugenteam.com
+Infinity classic Team - www.infinityclassicteam.com
 ======================================
 
 ==============
@@ -171,7 +171,7 @@ UltraRoboNinja Special Thanks
 ==============
 * ZVitor - Helping me finish this character
 * Team Spoiler - Encouragement and helping hands
-* Infinity Mugen Team - Inspiring me and helping me learn the ropes of M.U.G.E.N in the first place
+* Infinity classic Team - Inspiring me and helping me learn the ropes of classic in the first place
 * My girlfriend Mandie - For introducing me to Ms Marvel and for cheering me on the whole way
 * Crow - Coloring the large portrait
 * Dshiznetz - Ripping the Hyper Beam sprites

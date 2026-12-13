@@ -1005,8 +1005,8 @@ anim = -1
 sound = -1
 move = 0
 darken = 1
-;endcmdbuftime = (winmugen only)
-;pausebg =  (winmugen only)
+;endcmdbuftime = (legacy engine only)
+;pausebg =  (legacy engine only)
 ;ignorehitpause =
 ;persistent =
 

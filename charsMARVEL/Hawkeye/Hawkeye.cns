@@ -7500,7 +7500,7 @@ volume = 255
 ;Damage Dampener ==================================================
 ;The damage dampener exists for public release of a character. In general
 ;since the MvC style characters can chain more attacks together it's
-;easier to defeat other "normal" mugen characters. This damage dampener
+;easier to defeat other "normal" classic characters. This damage dampener
 ;esists to help mitigate this issue. This dampener will be disables for the
 ;1.0 full release of SMvC - EoH.
 

@@ -60,7 +60,7 @@
 ;   Note: Successive direction symbols are always expanded in a manner similar
 ;         to this example:
 ;           command = F, F
-;         is expanded when MUGEN reads it, to become equivalent to:
+;         is expanded when classic reads it, to become equivalent to:
 ;           command = F, >~F, >F
 ;
 ;   It is recommended that for most "motion" commads, eg. quarter-circle-fwd,
@@ -1270,7 +1270,7 @@ trigger1 = NumHelper(27) = 0
 ; The main purpose of having these next two controllers here at the top of
 ; StateDef -1 is to make sure the AI helper never changes to a different state,
 ; nor encounters any VarSets within State -1.
-; But they also improve efficiency by preventing Mugen from wasting time
+; But they also improve efficiency by preventing classic from wasting time
 ; processing the entire State -1 for the helper.
 [State -1, AI Helper Check]
 type = ChangeState

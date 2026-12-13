@@ -1325,7 +1325,7 @@
     {
       "id": "MVCI_ULTRON",
       "displayName": "Ultron",
-      "author": "McCready, Enzo, Magus & Scruffydragon + Mugenesis Team",
+      "author": "McCready, Enzo, Magus & Scruffydragon",
       "description": "",
       "sizeMB": 26,
       "bundled": false,
@@ -2540,19 +2540,6 @@
     }
   ],
   "stages": [
-    {
-      "id": "Badda_Large_Stage",
-      "displayName": "Badda (Large Stage)",
-      "author": "nawaf",
-      "description": "",
-      "sizeMB": 5,
-      "bundled": false,
-      "cdnBase": "https://cdn.jsdelivr.net/gh/FightingGameEngine/DemoAssets@main/stages/",
-      "files": [
-        "Badda_Large_Stage.def",
-        "Badda_Large_Stage.sff"
-      ]
-    },
     {
       "id": "Bookshop",
       "displayName": "Bookshop",

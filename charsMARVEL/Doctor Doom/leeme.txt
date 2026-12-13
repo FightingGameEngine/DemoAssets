@@ -1,4 +1,4 @@
-Doctor Doom para mugen version 1.0 120% http://eternal.mgbr.net
+Doctor Doom para classic version 1.0 120% http://eternal.mgbr.net
 ============================================
 
 ¿Que tiene este personaje ?
@@ -134,7 +134,7 @@ D, DF, F, c+x --------------------------D, DB, B, c+x
 Agradecimientos : 
 
 Ante todo a ti por bajarte el personaje y saber valorar el trabajo de los autores, en segundo
-lugar a dos personas que han hecho que este personaje haya sido creado para mugen y que ripea
+lugar a dos personas que han hecho que este personaje haya sido creado para classic y que ripea
 ron al doctor doom y confiaron en mi para programarlo. Uno de ellos Maximus o Alexander que fue quien
 lo ripeo y quien me animo hacerlo, a ti muchisimas gracias por tu esfuerzo y dedicacion .
 
@@ -150,7 +150,7 @@ gran creador. Visitad su pagina sin falta : http://ffproject.cjb.net
 
 A mi buen amigo Clarens por crear unas dificiles paletas del doctor Doom, a mi buen amigo Inverse por echarme
 broncas y ayudarme cuando lo necesitaba. A Shinryuke y Cepo, Lumina y mucha gente como Sly y mas que me ayudaron a mejora al 
-Doctor Doom y a todo el canal de # Mugenspain de IRC HISPANO.
+Doctor Doom y a todo el canal de # classicspain de IRC HISPANO.
 
 He de decir que el 94 por ciento es codigo propio el 4 por ciento de Carnificia y el 2% del
 codigo de MistyBlake creador del capamerica.( Deteccion de niveles).

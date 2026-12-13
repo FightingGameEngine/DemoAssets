@@ -8,7 +8,7 @@ type=varset
 trigger1=1
 fvar(1)=   -2         ;In seconds.
                            ;Use -1 for infinite time.
-                           ;Use -2 to play under Mugen's own time limit rules.
+                           ;Use -2 to play under classic's own time limit rules.
 
 
 [State set ENEMY LIFE]
@@ -17,7 +17,7 @@ trigger1=1
 var(4)=     120             ;Enemies' starting life.
                            ;143 for AoF2 accuracy. Do note that in AoF2 it just took one strong
                            ;normal attack to defeat each thug, so in the end 40 is a more
-                           ;accurate value for Mugen.
+                           ;accurate value for classic.
 
 [State set DAMAGE MULTIPLIER]
 type=varset

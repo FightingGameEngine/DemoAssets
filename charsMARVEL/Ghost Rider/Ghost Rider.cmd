@@ -60,7 +60,7 @@
 ;   Note: Successive direction symbols are always expanded in a manner similar
 ;         to this example:
 ;           command = F, F
-;         is expanded when MUGEN reads it, to become equivalent to:
+;         is expanded when classic reads it, to become equivalent to:
 ;           command = F, >~F, >F
 ;
 ;   It is recommended that for most "motion" commads, eg. quarter-circle-fwd,

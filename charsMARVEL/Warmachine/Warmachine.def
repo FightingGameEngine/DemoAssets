@@ -35,7 +35,7 @@ mugenversion = 1.0
 author = "Logansam"
 pal.defaults = 1,4,3,2,5,6
 ;localcoord= 384,224 ; scruffydragon set
-localcoord= 320,240 ; normal mugen
+localcoord= 320,240 ; normal classic
 
 [Files]
 sprite = Warmachine.sff

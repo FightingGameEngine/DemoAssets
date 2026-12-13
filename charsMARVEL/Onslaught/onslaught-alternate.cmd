@@ -121,9 +121,9 @@ time = 1
 ; as possible, you can add more equivalents for your own commands here too,
 ; and add to the XOR VarSet controller's triggers accordingly.
 
-; And of course, if you've run out of unique command labels (Mugen allows
+; And of course, if you've run out of unique command labels (classic allows
 ; 128), you can remove as many of these as you want.  You'll of course need
-; to modify the XOR VarSet controller's triggers accordingly, but Mugen
+; to modify the XOR VarSet controller's triggers accordingly, but classic
 ; will let you know if you forget to do so. :)
 
 ;-| Single Button |---------------------------------------------------------
@@ -374,7 +374,7 @@ time = 1
 ; The main purpose of having these next two controllers here at the top of
 ; StateDef -1 is to make sure the AI helper never changes to a different state,
 ; nor encounters any VarSets within State -1.
-; But they also improve efficiency by preventing Mugen from wasting time
+; But they also improve efficiency by preventing classic from wasting time
 ; processing the entire State -1 for the helper.
 [State -1, AI Helper Check]
 type = ChangeState

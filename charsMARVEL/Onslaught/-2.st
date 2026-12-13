@@ -8,7 +8,7 @@ params = prevstateno, var(5), pos z, SelfAnimExist(Anim), fvar(10);fvar(2), var(
 
 ; ============================================================================
 ; Begin Winane Training Mode Detection Code
-; http://www.mugenguild.net/~winane/
+; http://www.classicguild.net/~winane/
 
 [State -2, Increment]
 type = VarAdd

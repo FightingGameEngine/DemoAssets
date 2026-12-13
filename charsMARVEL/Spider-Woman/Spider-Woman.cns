@@ -24,8 +24,8 @@ defence = 100
 fall.defence_up = 50
 liedown.time = 50
 airjuggle = 15
-sparkno = s7710 ;Mugen default is 2
-guard.sparkno = s6767 ;Mugen default is 40
+sparkno = s7710 ;classic default is 2
+guard.sparkno = s6767 ;classic default is 40
 KO.echo = 0
 volume = 555
 IntPersistIndex = 60
@@ -272,7 +272,7 @@ flag = Intro
 [State 190, ChangeState]
 type = ChangeState
 trigger1 = AnimTime = 0
-value = 193 ;Mugen default is 0
+value = 193 ;classic default is 0
 
 ;-------------------------------------------------------------------------------
 ;Intro2
@@ -315,7 +315,7 @@ flag = Intro
 [State 190, ChangeState]
 type = ChangeState
 trigger1 = AnimTime = 0
-value = 193 ;Mugen default is 0
+value = 193 ;classic default is 0
 
 ;-------------------------------------------------------------------------------
 

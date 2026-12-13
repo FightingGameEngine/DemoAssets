@@ -24,4 +24,4 @@ Colossus
 
 
 more info:
-http://www.infinitymugenteam.com/infinity.wiki/mediawiki/index.php?title=Colossus_(ZVitor)
+http://www.infinityclassicteam.com/infinity.wiki/mediawiki/index.php?title=Colossus_(ZVitor)

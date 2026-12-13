@@ -37,7 +37,7 @@ SuperMoveTime = 2147483647
 ; working on the character, then all you need to do is temporarily disable
 ; this controller.  Or, if you want to permanently disable this controller in
 ; Training mode, then you could use the Training mode detection code available
-; from my site ( http://www.mugenguild.net/~winane/ ), and then just add a
+; from my site ( http://www.classicguild.net/~winane/ ), and then just add a
 ; "(var(59)&63)>30" triggerall to this controller.
 ; Alternatively, you can just set "Dummy control" to "Manual", press a P2 button
 ; to kill the AI helper, and then set dummy control back to "Cooperative".  (In
@@ -65,11 +65,11 @@ trigger1 = var(57) = -2 && !IsHelper
 trigger1 = Alive && RoundState = 2
 var(57) = 1
 
-; This method works somewhat in Linux Mugen version 2002.04.14,
+; This method works somewhat in Linux classic version 2002.04.14,
 ; whereas the old humanly-impossible commands method does not.
 ; It is very important that this controller NOT be moved to State -2.
 ; Note that this part won't work nearly as well if AI.Cheat is turned off
-; in mugen.cfg.
+; in classic.cfg.
 [State -3, XOR]
 type = VarSet
 triggerall = var(57)!=1 && !IsHelper

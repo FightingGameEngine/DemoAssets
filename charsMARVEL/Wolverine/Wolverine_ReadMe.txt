@@ -1,12 +1,12 @@
 ======================================
 Avengers vs. X-Men
 
-Wolverine - Mugen 1.0
+Wolverine - classic 1.0
 Version 1.16
 08/28/2013
 
 by ZVitor
-Infinity Mugen Team - www.infinitymugenteam.com
+Infinity classic Team - www.infinityclassicteam.com
 ======================================
 
 ==============

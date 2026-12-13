@@ -1,7 +1,7 @@
 ========= Professor X ============
 by Twinimage
 
-As a partaker of this MUGEN character you now have the responsibility of not stealing, and/or using as your own work, the sprites or code of this character.
+As a partaker of this classic character you now have the responsibility of not stealing, and/or using as your own work, the sprites or code of this character.
 Please do not host this character anywhere else, do not claim this character or anything that is part of it as your own and above all else, do not use this work for commercial purposes.
 If you MUST insist on asking to use my sprites or my code, please contact me and we'll see if the reasons are solid enough. A lot of work went into this character, so don't steal please!
 Thank you.
@@ -56,8 +56,8 @@ Beta testers - The Project X team, and me, Twinimage
 IF I HAVE FORGOTTEN SOMEONE, PLEASE LET ME KNOW
 
 Special Thanks to:
--Elecbyte for creating MUGEN and all the other MUGEN creators for making MUGEN creation possible and/or easier
--Capcom for creating the Marvel vs Capcom series, inspiring many cool MUGEN projects
+-Elecbyte for creating classic and all the other classic creators for making classic creation possible and/or easier
+-Capcom for creating the Marvel vs Capcom series, inspiring many cool classic projects
 -Scruffydragons (DC vs Marvel Team), fellow teammates at Project X, and all other supporters and/or inspirers for this work
 -Stan Lee, Jack Kirby and Marvel Comics for creating Professor X and the X-men
 -My family for putting up with my isolating myself in my room to make this

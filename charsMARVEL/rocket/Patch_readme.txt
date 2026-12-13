@@ -10,7 +10,7 @@ To entry the character in AI mode,
 firstly, please put the Folder "M_AI" and "rocket_M.def" into 
 the original character folder.
 
-then enter the filename below in [Characters] section in Mugen's "Select.def"
+then enter the filename below in [Characters] section in classic's "Select.def"
 
 rocket/rocket_M.def
 

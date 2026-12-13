@@ -353,7 +353,7 @@ type = Pause
 trigger1 = TimeMod = 3,1
 time = 2
 movetime = 1
-;endcmdbuftime = (winmugen only)
+;endcmdbuftime = (legacy engine only)
 pausebg = 1
 
 [State 3200, back to normal]

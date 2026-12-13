@@ -17,15 +17,15 @@ Sprite Edits, Programming-Code, Concepts ---->  Loganir
 
 |||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
 Observations:
-**** The sparks & effects on this character for solo release  is not the ones used on the  mugen projects the character are included.
+**** The sparks & effects on this character for solo release  is not the ones used on the  classic projects the character are included.
 
 ***** A.I. can be removed for one more easy, open the " sandman.def" in a text editor and  follow the instructions 
 
 ***** Hitsparks can be removed for the screenpack ones, open the " sandman.def" in a text editor and  follow the instructions 
 
 Projects this character belong:
-- "DCvsMarvel  mugen edition" 
-- "MvsC3: mugenesis of heroes"
+- "DCvsMarvel  classic edition" 
+- "MvsC3: genesis of heroes"
 - "Contest of Legends" 
 
 
@@ -36,7 +36,7 @@ Game origin -  Edited character
 Version - 1.0
 *GAMEPLAY:  VS style with some custom stuff
 
-WINMUGEN  ONLY
+WINclassic  ONLY
 
 =========================================================================================
 
@@ -161,7 +161,7 @@ beta 0.4 >>>>>>> 0.6:    2005/2006
 - Get hits
 - 1 intro & winpose 
 - 1 hyper portrait
-- 1 portrait (needs one default mugen size)
+- 1 portrait (needs one default classic size)
 - Voices
 - Sparks MVC2 custom and similar FX edited from others games
 - Super Jump
@@ -398,13 +398,13 @@ So way back in 2005 McCready request  some help about his Sandman wip, and here 
 of hard work doing this character. That's a long journey where we develop a brand new set of hypers, 
 specials and attacks to finish this character.  I like to think we inspire each other when creating stuff for Sandman. 
 Thanks for letting me join you in this dream buddy!   I just want say developing Sandman with McCready was very fun
-and hope everybody enjoy playing with him on mugen.
+and hope everybody enjoy playing with him on classic.
 
 
 McCREADY:
 This character was innicially started by me (McCready) for the Fantastic Four project lead by Kalangueb.
 After working on him for some time he was stopped for some years because I had other easier wips going on.
-It was only when I joined mugenesis that I made a topic saying that I wanted to continue him, but I needed help.
+It was only when I joined genesis that I made a topic saying that I wanted to continue him, but I needed help.
 Loganir as the great friend he is started working with me on this project and I can't thank him enought. Because
 of him, this character is so much more than it was ever going to be. The quality of his sprites, ideas and code
 are beyond normal. Thanks, buddy!
@@ -433,9 +433,9 @@ Credits and  Special Thanks:
 -  Hecbator for the edited logo "Sinister Six". 
 -  Kalangueb for giving the idea to start this wip.
 -  Mû for beta testing feedback and editing 2 get hit sprites. 
--  Mugenesis MvsC3 team for all the incentive, impressions and input  in Sandman forum topic these last years.
+-  Genesis MvsC3 team for all the incentive, impressions and input  in Sandman forum topic these last years.
 -  Nino for reporting binding sand issue on PDM forum.
--  Mugen fighters guild forum for the fixes pointed on Sandy topic ( intence_mc, Kfm, Mike, Sanzam2058, Yo moms know me)
+-  classic fighters guild forum for the fixes pointed on Sandy topic ( intence_mc, Kfm, Mike, Sanzam2058, Yo moms know me)
 -  Phantom.of.the.Server for beta-testing feedback, suggestions and share some codes with me in the past.
 -  Prime Op for helping create the design of Sandman's face.
 -  ScruffyDragon's (Enzo, Beja,TitanGoku, Wucash) from DCvM forum for impressions and tests.
@@ -449,7 +449,7 @@ Credits and  Special Thanks:
 Wuwo(RumbleFish, CFJ, various), Xenozip&Blip(GGXX), NEW&ZantetsuMug(Tohou),  P.O.T.S (FF7,FF8)
 
 -  Thanks to these guys who share code archives open source online. Good material to work around
- Flowagirl/Necromancer archive codes,  Mgbr archive codes, Mugen fighters guild code snippet, PDM archive codes.
+ Flowagirl/Necromancer archive codes,  Mgbr archive codes, classic fighters guild code snippet, PDM archive codes.
 
 All  this people contribute to turn this character into reality,  Many special big Thanks to all of you!!!
 
@@ -466,7 +466,7 @@ Sandman created using Photoshop - Fighter Factory - MEE - ZcharCad. Many thanks 
 
 
 ****************************************************************************************************
-Please, people owner of Mugen communities and projects:
+Please, people owner of classic communities and projects:
 -Don't  host the character without previous authorization.
 -Don't extract the sprites from his SFF and try edit and pass them off as your own.
 -Permissions, modifications or anything related to the character contact us first, 

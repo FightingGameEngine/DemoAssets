@@ -308,8 +308,8 @@ ontop = 1
 
 [State 20191, EnvShake]
 type = EnvShake
-trigger1 = !(Time % 4)	;!(Time % 2) - Accurate to ingame but doesn't look right in MUGEN
-time = 8		; time = 4 - Accurate to ingame but doesn't look right in MUGEN
+trigger1 = !(Time % 4)	;!(Time % 2) - Accurate to ingame but doesn't look right in classic
+time = 8		; time = 4 - Accurate to ingame but doesn't look right in classic
 
 [State 20191, Rocks]
 type = Helper

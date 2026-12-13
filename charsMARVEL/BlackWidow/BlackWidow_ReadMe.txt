@@ -1,7 +1,7 @@
 ======================================
 Avengers vs. X-Men
 
-Black Widow- Mugen 1.0
+Black Widow- classic 1.0
 Version 1.16
 8/29/2013
 
@@ -10,7 +10,7 @@ Smart pallet by: Hypersonic & Arkady
 Sound rips by:	 ANC & Arkady
 Coded by:	 Arkady & Acey
 
-Infinity Mugen Team - www.infinitymugenteam.com
+Infinity classic Team - www.infinityclassicteam.com
 ======================================
 
 ==============

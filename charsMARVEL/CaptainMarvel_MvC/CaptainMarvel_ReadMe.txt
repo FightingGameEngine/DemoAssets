@@ -5,7 +5,7 @@ Captain Marvel - Version 1
 03/05/08*
 
 by Acey & eSkRo
-Infinity Mugen Team - www.infinitymugenteam.com
+Infinity classic Team - www.infinityclassicteam.com
 ======================================
 
 Unofficial History: Genis-Vell was born from the genes of the then recently deceased Mar-Vell. Raised by his mother Elysius, and implanted with a false identity, Genis grew to manhood and was eventually pulled back in time to the present where he now shares a bond with Rock Jones, the same man who had adventured with Mar-Vell, years earlier.

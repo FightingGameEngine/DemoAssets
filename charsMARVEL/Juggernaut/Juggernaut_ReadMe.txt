@@ -1,12 +1,12 @@
 ======================================
 X-Men: Second Coming
 
-Juggernaut - Mugen 1.0
+Juggernaut - classic 1.0
 Version 1.0
 *10/14/11
 
 by ZVitor & Acey
-Infinity Mugen Team - www.infinitymugenteam.com
+Infinity classic Team - www.infinityclassicteam.com
 ======================================
 
 ==============

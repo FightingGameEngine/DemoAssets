@@ -1,12 +1,12 @@
 ======================================
 Avengers vs. X-Men
 
-Beast - Mugen 1.0
+Beast - classic 1.0
 Version 1.16
 09/04/2013
 
 by Acey
-Infinity Mugen Team - www.infinitymugenteam.com
+Infinity classic Team - www.infinityclassicteam.com
 ======================================
 
 ==============

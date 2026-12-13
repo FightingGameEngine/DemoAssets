@@ -219,7 +219,7 @@ Thanks to Colosse for the improvement in the code for the hyper move golden armo
 --------------------------- BY ALEXZIQ, aa250, and bdc----------------------------------------------
 
 
-the best template in mugen for me :)
+the best template in classic for me :)
 
 
 

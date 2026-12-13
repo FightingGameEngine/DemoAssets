@@ -1,7 +1,7 @@
 ======================================
 Avengers vs. X-Men
 
-Emma Frost - Mugen 1.0
+Emma Frost - classic 1.0
 Version 1.16
 sprites: Eclipse & X-Fields, code: Wucash & Ryou Win & ZVitor
 
@@ -9,7 +9,7 @@ Sprites by X-Fields & Eclipse
 Programming by ZVitor (started by Wucash)
 Smart Palette by Arkady and Acey
 
-Infinity Mugen Team - www.infinitymugenteam.com
+Infinity classic Team - www.infinityclassicteam.com
 ======================================
 
 ==============
@@ -190,7 +190,7 @@ Primeiramente agradeço a Deus pelo ano cheio de trabalhos que me possibilitaram 
 
 Agradeço a minha mãe por ter me gerado e me apoiado em todas as minhas empreitadas e a minha avó e ao meu tio avô pela criação artistica e pelas criticas dadas em todos os meus trabalhos
 
-Agradeço Ao Eclipse, um parceiro formidável no mugen em todas as horas,Sem ele esse char nao seria lançado e ao Beja, um colaborador sem igual nesse char.
+Agradeço Ao Eclipse, um parceiro formidável no classic em todas as horas,Sem ele esse char nao seria lançado e ao Beja, um colaborador sem igual nesse char.
 
 Agradeço a Marvel Comics pelos arcos de histórias que me inspiraram e motivaram a fazer esse char.
 
